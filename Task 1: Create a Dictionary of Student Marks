@@ -1,0 +1,10 @@
+dict = {
+    "upendra" : 80,
+    "rao" : 50
+}
+
+user = input("Enter the Student's Name :")
+if user in dict:
+    print(f"{user}'s marks is {dict[user]}.")
+else:
+    print("Student not found")
